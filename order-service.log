@@ -1,0 +1,5 @@
+2023-12-25T14:30:27.678Z [INFO] order-service: Order creation aborted due to payment failure, request_id=req_abc123
+2023-12-25T14:35:17.234Z [INFO] order-service: Order created successfully, order_id=ORD-001, user_id=67890, request_id=req_def456
+2023-12-25T14:35:18.567Z [INFO] order-service: Order confirmation email sent, order_id=ORD-001, request_id=req_def456
+2023-12-25T14:45:26.345Z [INFO] order-service: Order created successfully, order_id=ORD-002, user_id=11111, request_id=req_jkl012
+2023-12-25T14:45:27.678Z [INFO] order-service: Order confirmation email sent, order_id=ORD-002, request_id=req_jkl012

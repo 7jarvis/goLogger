@@ -1,0 +1,7 @@
+2023-12-25T14:30:15.123Z [INFO] user-service: User authenticated successfully, user_id=12345, request_id=req_abc123
+2023-12-25T14:30:20.456Z [INFO] user-service: User profile loaded, user_id=12345, request_id=req_abc123
+2023-12-25T14:35:10.789Z [INFO] user-service: User authenticated successfully, user_id=67890, request_id=req_def456
+2023-12-25T14:40:05.234Z [ERROR] user-service: Authentication failed, invalid credentials, user_id=99999, request_id=req_ghi789
+2023-12-25T14:45:12.567Z [INFO] user-service: User authenticated successfully, user_id=11111, request_id=req_jkl012
+2023-12-25T14:50:08.890Z [WARN] user-service: User account locked due to multiple failed attempts, user_id=22222, request_id=req_mno345 
+ladidada smell my penis
